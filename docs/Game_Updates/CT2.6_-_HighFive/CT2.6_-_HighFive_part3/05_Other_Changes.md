@@ -18,7 +18,7 @@
 
 |  | До сортировки | После сортировки |
 | --- | --- | --- |
-| До обновления | ![ct26p3](../../assets/images/chronicles/ct2_6p3/До_обновления_-_До_сортировки.jpg) | ![ct26p3](../../assets/images/chronicles/ct2_6p3/До_обновления_-_После_сортировки.jpg) |
-| HF3 | ![ct26p3](../../assets/images/chronicles/ct2_6p3/HF3_-_До_сортировки.jpg) | ![ct26p3](../../assets/images/chronicles/ct2_6p3/HF3_-_После_сортировки.jpg) |
+| До обновления | ![ct26p3](../../../assets/images/chronicles/ct2_6p3/До_обновления_-_До_сортировки.jpg) | ![ct26p3](../../../assets/images/chronicles/ct2_6p3/До_обновления_-_После_сортировки.jpg) |
+| HF3 | ![ct26p3](../../../assets/images/chronicles/ct2_6p3/HF3_-_До_сортировки.jpg) | ![ct26p3](../../../assets/images/chronicles/ct2_6p3/HF3_-_После_сортировки.jpg) |
 
 </div>
