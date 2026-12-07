@@ -39,10 +39,7 @@
 `//setskill [skill id] [level]` - Добавляет или меняет навык выбранного игрока, а без него — вашего персонажа.
 
 Формат ответа:
-
-```text
-set skill for (%s : %s) ( %d:%d )
-```
+> set skill for (%s : %s) ( %d:%d )
 
 ---
 
@@ -53,40 +50,28 @@ set skill for (%s : %s) ( %d:%d )
 `//event`
 
 Сообщение:
-
-```text
-Not available command
-```
+> Not available command
 
 ---
 
 `//eventview`
 
 Сообщение:
-
-```text
-Not available command
-```
+> Not available command
 
 ---
 
 `//delskill [skill id]` - Удаляет навык выбранного игрока, а без него — вашего персонажа.
 
 Формат ответа:
-
-```text
-delete skill for (%s : %s) ( Id : %d ) result = %d
-```
+> delete skill for (%s : %s) ( Id : %d ) result = %d
 
 ---
 
 `//who` - Показывает счётчики current, playing, private store и max.
 
 Формат ответа:
-
-```text
-current(%d), playing(%d), private store(%d), max(%d)
-```
+> current(%d), playing(%d), private store(%d), max(%d)
 
 ---
 
@@ -133,10 +118,7 @@ current(%d), playing(%d), private store(%d), max(%d)
 `//setonetimequest [quest id] [state]`
 
 Формат ответа:
-
-```text
-set onetimequest for (%s : %s) ( %d:%d )
-```
+> set onetimequest for (%s : %s) ( %d:%d )
 
 ---
 
@@ -163,9 +145,8 @@ set onetimequest for (%s : %s) ( %d:%d )
 `//gmon`
 
 Сообщения:
-
-- `Now, you cannot be seen.`
-- `Now, you cannot die.`
+> Now, you cannot be seen.  
+> Now, you cannot die.
 
 ---
 
@@ -292,20 +273,14 @@ set onetimequest for (%s : %s) ( %d:%d )
 `//setcastleincome [id] [0..1] [1] [0..100000000]`
 
 Формат ответа:
-
-```text
-tax income[%I64d]
-```
+> tax income[%I64d]
 
 ---
 
 `//settax castle 0...100`
 
 Формат ответа:
-
-```text
-castle[%d] : tax rate[%d]
-```
+> castle[%d] : tax rate[%d]
 
 ---
 
@@ -316,10 +291,7 @@ castle[%d] : tax rate[%d]
 `//version`
 
 Формат ответа:
-
-```text
-Server Update Version : %s
-```
+> Server Update Version : %s
 
 ---
 
@@ -330,10 +302,7 @@ Server Update Version : %s
 `//show_iobuffer`
 
 Сообщение:
-
-```text
-Current IO Buffer Count
-```
+> Current IO Buffer Count
 
 ---
 
@@ -384,37 +353,31 @@ Current IO Buffer Count
 `//skillmod`
 
 Формат ответа:
-
-```text
-ReuseBonus : %d
-```
+> ReuseBonus : %d
 
 ---
 
 `//diet [on|off]`
 
 Сообщения:
-
-- `Currently, you are on diet mode.`
-- `Currently, you are not on diet mode..`
+> Currently, you are on diet mode.  
+> Currently, you are not on diet mode..
 
 ---
 
 `//undying [on|off]` - Переключает у вашего персонажа флаг режима «не умирать».
 
 Сообщения:
-
-- `Currently, you cannot die.`
-- `Currently, you can die.`
+> Currently, you cannot die.  
+> Currently, you can die.
 
 ---
 
 `//hide [on|off]`
 
 Сообщения:
-
-- `Currently, you cannot be seen.`
-- `Currently, you can be seen.`
+> Currently, you cannot be seen.  
+> Currently, you can be seen.
 
 ---
 
@@ -485,10 +448,7 @@ ReuseBonus : %d
 `//remove_skill_delay skill_id` - Удаляет текущую запись задержки указанного навыка у вашего персонажа.
 
 Формат ответа:
-
-```text
-remove skill delay(%d)
-```
+> remove skill delay(%d)
 
 ---
 
@@ -503,10 +463,7 @@ remove skill delay(%d)
 `//remove_item_delay item_class_id` - Запрашивает сброс задержки предмета у выбранного игрока с учётом общей группы.
 
 Формат ответа:
-
-```text
-remove item delay(%d)
-```
+> remove item delay(%d)
 
 ---
 
@@ -561,20 +518,14 @@ remove item delay(%d)
 `//setarea_all [areaType:all or type(0~11)] [on|off]`
 
 Формат ответа:
-
-```text
-[%s] is %s
-```
+> [%s] is %s
 
 ---
 
 `//areaname`
 
 Формат ответа:
-
-```text
-area : [%s]
-```
+> area : [%s]
 
 ---
 
@@ -613,10 +564,9 @@ area : [%s]
 `//show_agit_info agit_name`
 
 Форматы ответов:
-
-- `Residence name[%s], id[%d], owner_id[%d], SaleState[%d]`
-- `for sale. auction end time [%d/%d/%d %d:0:0], bid count[%d], min price[%d]`
-- `Owner Pledge Name[%s], Master Name[%s], Next Pay Time[%d/%d/%d %d:%d:%d], Pay Fail Count[%d]`
+> Residence name[%s], id[%d], owner_id[%d], SaleState[%d]  
+> for sale. auction end time [%d/%d/%d %d:0:0], bid count[%d], min price[%d]  
+> Owner Pledge Name[%s], Master Name[%s], Next Pay Time[%d/%d/%d %d:%d:%d], Pay Fail Count[%d]
 
 ---
 
@@ -647,10 +597,7 @@ area : [%s]
 `//ask_residence`
 
 Формат ответа:
-
-```text
-residence type: [%s], residence id: [%d], residence name: [%s]
-```
+> residence type: [%s], residence id: [%d], residence name: [%s]
 
 ---
 
@@ -669,29 +616,22 @@ residence type: [%s], residence id: [%d], residence name: [%s]
 `//set_siege_end castle year mon day hour min`
 
 Форматы ответов:
-
-- `Now: %s`
-- `End: %s`
+> Now: %s  
+> End: %s
 
 ---
 
 `//ask_now`
 
 Формат ответа:
-
-```text
-Now: %s
-```
+> Now: %s
 
 ---
 
 `//show_castle_door_hp castle`
 
 Формат ответа:
-
-```text
-DOOR[%s]: HP[%d] MAXHP[%d] BASEHP[%d] (mdefend:[%d] pdefend:[%d])
-```
+> DOOR[%s]: HP[%d] MAXHP[%d] BASEHP[%d] (mdefend:[%d] pdefend:[%d])
 
 ---
 
@@ -759,10 +699,7 @@ DOOR[%s]: HP[%d] MAXHP[%d] BASEHP[%d] (mdefend:[%d] pdefend:[%d])
 `//viewpower`
 
 Формат ответа:
-
-```text
-You have a power[%d]
-```
+> You have a power[%d]
 
 ---
 
@@ -801,38 +738,36 @@ You have a power[%d]
 `//show_bp`
 
 Форматы ответов:
-
-- `PLEDGE_WAR_TIMEOUT(1)= %d`
-- `PLEDGE_OUST_PENALTY_TIMEOUT(2)= %d`
-- `PLEDGE_WITHDRAW_PENALTY_TIMEOUT(3)= %d`
-- `PLEDGE_OUSTED_PENALTY_TIMEOUT(4)= %d`
-- `PLEDGE_RECHALLENGE_PENALTY_TIMEOUT(5)= %d`
-- `PLEDGE_RECHALLENGE_DESPITE_REJECTION_PENALTY_TIMEOUT(6)= %d`
-- `PLEDGE_DISMISS_TIMEOUT(7)= %d`
-- `PLEDGE_DISMISS_PENALTY_TIMEOUT(8)= %d`
-- `CASTLE_ANNOUNCE_TIME(9)= %d`
-- `CASTLE_STANDBY_TIME(10)= %d`
-- `ALLIANCE_OUST_PENALTY_TIMEOUT(12)= %d`
-- `ALLIANCE_WITHDRAW_PENALTY_TIMEOUT(13)= %d`
-- `ALLIANCE_OUSTED_PENALTY_TIMEOUT(14)= %d`
-- `ALLIANCE_DISMISS_PENALTY_TIMEOUT(15)= %d`
-- `ALLIANCE_RECHALLENGE_PENALTY_TIMEOUT(16)= %d`
-- `ALLIANCE_RECHALLENGE_DESPITE_REJECTION_PENALTY_TIMEOUT(17)= %d`
+> PLEDGE_WAR_TIMEOUT(1)= %d  
+> PLEDGE_OUST_PENALTY_TIMEOUT(2)= %d  
+> PLEDGE_WITHDRAW_PENALTY_TIMEOUT(3)= %d  
+> PLEDGE_OUSTED_PENALTY_TIMEOUT(4)= %d  
+> PLEDGE_RECHALLENGE_PENALTY_TIMEOUT(5)= %d  
+> PLEDGE_RECHALLENGE_DESPITE_REJECTION_PENALTY_TIMEOUT(6)= %d  
+> PLEDGE_DISMISS_TIMEOUT(7)= %d  
+> PLEDGE_DISMISS_PENALTY_TIMEOUT(8)= %d  
+> CASTLE_ANNOUNCE_TIME(9)= %d  
+> CASTLE_STANDBY_TIME(10)= %d  
+> ALLIANCE_OUST_PENALTY_TIMEOUT(12)= %d  
+> ALLIANCE_WITHDRAW_PENALTY_TIMEOUT(13)= %d  
+> ALLIANCE_OUSTED_PENALTY_TIMEOUT(14)= %d  
+> ALLIANCE_DISMISS_PENALTY_TIMEOUT(15)= %d  
+> ALLIANCE_RECHALLENGE_PENALTY_TIMEOUT(16)= %d  
+> ALLIANCE_RECHALLENGE_DESPITE_REJECTION_PENALTY_TIMEOUT(17)= %d
 
 ---
 
 `//show_castle_info castle`
 
 Форматы ответов:
-
-- `status [%s]: %s [%d]SECs (%d DAY %d HOUR %d MIN %d SEC)`
-- `siege elapsed [%d]SECs (castle only %d HOUR %d MIN %d SEC)`
-- `lost time [%d]SECs (castle only %d HOUR %d MIN %d SEC)`
-- `%s [%d]SECs (%d DAY %d HOUR %d MIN %d SEC)`
-- `siege period [%d]SECs (%d HOUR %d MIN %d SEC)`
-- `NPC Server [%s]`
-- `owner id [%d] name [%s] (master[%s])`
-- `team battle agit status [%s]`
+> status [%s]: %s [%d]SECs (%d DAY %d HOUR %d MIN %d SEC)  
+> siege elapsed [%d]SECs (castle only %d HOUR %d MIN %d SEC)  
+> lost time [%d]SECs (castle only %d HOUR %d MIN %d SEC)  
+> %s [%d]SECs (%d DAY %d HOUR %d MIN %d SEC)  
+> siege period [%d]SECs (%d HOUR %d MIN %d SEC)  
+> NPC Server [%s]  
+> owner id [%d] name [%s] (master[%s])  
+> team battle agit status [%s]
 
 ---
 
@@ -871,10 +806,7 @@ You have a power[%d]
 `//show_door_hp door`
 
 Формат ответа:
-
-```text
-DOOR[%s]: HP[%d] MAXHP[%d] BASEHP[%d] (mdefend:[%d] pdefend:[%d])
-```
+> DOOR[%s]: HP[%d] MAXHP[%d] BASEHP[%d] (mdefend:[%d] pdefend:[%d])
 
 ---
 
@@ -889,9 +821,8 @@ DOOR[%s]: HP[%d] MAXHP[%d] BASEHP[%d] (mdefend:[%d] pdefend:[%d])
 `//sesame [open | close]`
 
 Форматы ответов:
-
-- `Open Sesame~ [%s] door`
-- `Close Sesame~ [%s] door`
+> Open Sesame~ [%s] door  
+> Close Sesame~ [%s] door
 
 ---
 
@@ -958,14 +889,13 @@ DOOR[%s]: HP[%d] MAXHP[%d] BASEHP[%d] (mdefend:[%d] pdefend:[%d])
 `//view_tb agit`
 
 Форматы ответов:
-
-- `=== %s ===`
-- `defender id:[%d][online][%s] npctype:[%d]`
-- `entry id:[%d][online][%s]`
-- `entry id:[%d][offline]`
-- `defender pledge id [%d][offline] npctype:[%d]`
-- `attacker id:[%d][online][%s] color:[%d] npctype:[%d]`
-- `attacker pledge id [%d][offline] color:[%d] npctype:[%d]`
+> === %s ===  
+> defender id:[%d][online][%s] npctype:[%d]  
+> entry id:[%d][online][%s]  
+> entry id:[%d][offline]  
+> defender pledge id [%d][offline] npctype:[%d]  
+> attacker id:[%d][online][%s] color:[%d] npctype:[%d]  
+> attacker pledge id [%d][offline] color:[%d] npctype:[%d]
 
 ---
 
@@ -996,10 +926,7 @@ DOOR[%s]: HP[%d] MAXHP[%d] BASEHP[%d] (mdefend:[%d] pdefend:[%d])
 `//is_in_water`
 
 Формат ответа:
-
-```text
-near water : %s, rough water : %s, detailed test : %s (surface height : %d), FloatingMode : %s
-```
+> near water : %s, rough water : %s, detailed test : %s (surface height : %d), FloatingMode : %s
 
 ---
 
@@ -1074,10 +1001,7 @@ near water : %s, rough water : %s, detailed test : %s (surface height : %d), Flo
 `//get_petition_disable_time`
 
 Формат ответа:
-
-```text
-petition system is disabled from %d to %d. current time %d:%d
-```
+> petition system is disabled from %d to %d. current time %d:%d
 
 ---
 
@@ -1124,10 +1048,7 @@ petition system is disabled from %d to %d. current time %d:%d
 `//show_clan_info pledge_name`
 
 Формат ответа:
-
-```text
-name[%s], master[%s], level[%d], member level sum[%d], namevalue[%d], connected no[%d/%d(total)], challengeTime[%d], oustTime[%d]
-```
+> name[%s], master[%s], level[%d], member level sum[%d], namevalue[%d], connected no[%d/%d(total)], challengeTime[%d], oustTime[%d]
 
 ---
 
@@ -1138,10 +1059,7 @@ name[%s], master[%s], level[%d], member level sum[%d], namevalue[%d], connected 
 `//show_castle_tax castle`
 
 Формат ответа:
-
-```text
-castle[%s], tax rate[%d], tax income[%I64d]
-```
+> castle[%s], tax rate[%d], tax income[%I64d]
 
 ---
 
@@ -1181,18 +1099,16 @@ castle[%s], tax rate[%d], tax income[%I64d]
 - `//snoop [char name | .] [no | off]`
 
 Форматы ответов:
-
-- `Now, you end snooping %s.`
-- `Now, you are snooping %s.`
+> Now, you end snooping %s.  
+> Now, you are snooping %s.
 
 ---
 
 `//quiet [on|off]`
 
 Сообщения:
-
-- `Currently, Quiet world ON`
-- `Currently, Quiet world OFF`
+> Currently, Quiet world ON  
+> Currently, Quiet world OFF
 
 ---
 
@@ -1300,10 +1216,7 @@ castle[%s], tax rate[%d], tax income[%I64d]
 - `//ssq addtimeattack [room no] [part] [point]`
 
 Сообщение:
-
-```text
-this command is disabled
-```
+> this command is disabled
 
 ---
 
@@ -1354,20 +1267,14 @@ this command is disabled
 `//set_journal quest_id state`
 
 Формат ответа:
-
-```text
-set journal for (%s : %s) ( %d: %d)
-```
+> set journal for (%s : %s) ( %d: %d)
 
 ---
 
 `//set_journal_nr quest_id state`
 
 Формат ответа:
-
-```text
-setjournal_nr for (%s : %s) ( %d: %d)
-```
+> setjournal_nr for (%s : %s) ( %d: %d)
 
 ---
 
@@ -1385,20 +1292,14 @@ setjournal_nr for (%s : %s) ( %d: %d)
 - `//agitdeco list agit`
 
 Формат ответа:
-
-```text
-agit[%d] deco {type=%d level=%d id=%d remain=%02d:%02d:%02d}
-```
+> agit[%d] deco {type=%d level=%d id=%d remain=%02d:%02d:%02d}
 
 ---
 
 `//agitdecolist`
 
 Формат ответа:
-
-```text
-agit[%d] deco {type=%d level=%d id=%d remain=%02d:%02d:%02d}
-```
+> agit[%d] deco {type=%d level=%d id=%d remain=%02d:%02d:%02d}
 
 ---
 
@@ -1501,9 +1402,8 @@ agit[%d] deco {type=%d level=%d id=%d remain=%02d:%02d:%02d}
 `//switch_market_price_warning`
 
 Сообщения:
-
-- `Market Price Warning Enabled!!!`
-- `Market Price Warning Disabled!!!`
+> Market Price Warning Enabled!!!  
+> Market Price Warning Disabled!!!
 
 ---
 
@@ -1586,10 +1486,7 @@ agit[%d] deco {type=%d level=%d id=%d remain=%02d:%02d:%02d}
 - `//ns match_result class page`
 
 Формат ответа:
-
-```text
-Nobless[%d] Hero[%d] MatchCount[%d] WinCount[%d] LoseCount[%d] OlympiadPoint[%d] PreviousPoint[%d] OlympiadTradePoint[%d] HeroWinCount[%d]
-```
+> Nobless[%d] Hero[%d] MatchCount[%d] WinCount[%d] LoseCount[%d] OlympiadPoint[%d] PreviousPoint[%d] OlympiadTradePoint[%d] HeroWinCount[%d]
 
 ---
 
@@ -1611,10 +1508,7 @@ Nobless[%d] Hero[%d] MatchCount[%d] WinCount[%d] LoseCount[%d] OlympiadPoint[%d]
 - `//olympiad result winner loser point [draw]`
 
 Формат ответа:
-
-```text
-fieldId[%d] inzoneTypeId[%d]
-```
+> fieldId[%d] inzoneTypeId[%d]
 
 ---
 
@@ -1729,9 +1623,8 @@ fieldId[%d] inzoneTypeId[%d]
 `//switch_pledgewar_member_count_condition`
 
 Сообщения:
-
-- `pledge war member count condition disabled!!!`
-- `pledge war member count condition enabled!!!`
+> pledge war member count condition disabled!!!  
+> pledge war member count condition enabled!!!
 
 ---
 
@@ -1766,10 +1659,7 @@ fieldId[%d] inzoneTypeId[%d]
 `//show_pccafe`
 
 Формат ответа:
-
-```text
-pccafecode [%S]
-```
+> pccafecode [%S]
 
 ---
 
@@ -1942,10 +1832,7 @@ pccafecode [%S]
 `//re`
 
 Формат ответа:
-
-```text
-execute %s %s!
-```
+> execute %s %s!
 
 ---
 
@@ -1960,10 +1847,7 @@ execute %s %s!
 `//show_no_restart`
 
 Формат ответа:
-
-```text
-Gm_No_Restart_Position(%d, %d, %d), distance(%d), restart_point(%d, %d, %d)
-```
+> Gm_No_Restart_Position(%d, %d, %d), distance(%d), restart_point(%d, %d, %d)
 
 ---
 
@@ -1994,10 +1878,7 @@ Gm_No_Restart_Position(%d, %d, %d), distance(%d), restart_point(%d, %d, %d)
 `//daylight_saving`
 
 Формат ответа:
-
-```text
-daylight saving : %d
-```
+> daylight saving : %d
 
 ---
 
@@ -2012,28 +1893,23 @@ daylight saving : %d
 `//show_usermapdensity`
 
 Формат ответа:
-
-```text
-UserMapDensity --> MapNum : %d , Count : %d
-```
+> UserMapDensity --> MapNum : %d , Count : %d
 
 ---
 
 `//invisible [on|off]` - Переключает флаг видимости выбранной цели, а без цели — вашего персонажа.
 
 Сообщения:
-
-- `Currently, you cannot be seen.`
-- `Currently, you can be seen.`
+> Currently, you cannot be seen.  
+> Currently, you can be seen.
 
 ---
 
 `//targetable [on|off]` - Переключает возможность выбора цели, а без цели — вашего персонажа.
 
 Сообщения:
-
-- `Currently, your target cannot be targeted.`
-- `Currently, your target can be targeted.`
+> Currently, your target cannot be targeted.  
+> Currently, your target can be targeted.
 
 ---
 
@@ -2072,10 +1948,7 @@ UserMapDensity --> MapNum : %d , Count : %d
 `//play_scene`
 
 Формат ответа:
-
-```text
-play scene index=%d
-```
+> play scene index=%d
 
 ---
 
@@ -2116,10 +1989,7 @@ play scene index=%d
 `//vehicle`
 
 Формат ответа:
-
-```text
-Vehicle : Name(%s), Pos(%d, %d, %d) [sid : %d]
-```
+> Vehicle : Name(%s), Pos(%d, %d, %d) [sid : %d]
 
 ---
 
@@ -2134,10 +2004,7 @@ Vehicle : Name(%s), Pos(%d, %d, %d) [sid : %d]
 `//remove_caching_html [html name] ...`
 
 Формат ответа:
-
-```text
-[%s] is deleted
-```
+> [%s] is deleted
 
 ---
 
@@ -2237,10 +2104,7 @@ Vehicle : Name(%s), Pos(%d, %d, %d) [sid : %d]
 `//set_create_char_count`
 
 Формат ответа:
-
-```text
-Max Character / Account : %d
-```
+> Max Character / Account : %d
 
 ---
 
@@ -2255,9 +2119,8 @@ Max Character / Account : %d
 `//show_click_pos on/off`
 
 Сообщения:
-
-- `ok. show_click_pos off`
-- `ok. show_click_pos on`
+> ok. show_click_pos off  
+> ok. show_click_pos on
 
 ---
 
@@ -2276,18 +2139,16 @@ Max Character / Account : %d
 `//show_pos_trace [on / off]`
 
 Сообщения:
-
-- `show_pos_trace option turn on`
-- `show_pos_trace option turn off`
+> show_pos_trace option turn on  
+> show_pos_trace option turn off
 
 ---
 
 `//show_action_trace [on / off]`
 
 Сообщения:
-
-- `show_action_trace option turn on`
-- `show_action_trace option turn off`
+> show_action_trace option turn on  
+> show_action_trace option turn off
 
 ---
 
@@ -2302,18 +2163,16 @@ Max Character / Account : %d
 `//botcheckitem_npc`
 
 Форматы ответов:
-
-- `target [%s] had botcheckitem`
-- `target [%s] didn't have botcheckitem`
+> target [%s] had botcheckitem  
+> target [%s] didn't have botcheckitem
 
 ---
 
 `//botcheckitem_user`
 
 Форматы ответов:
-
-- `we suspected target [%s] of bot`
-- `declare target [%s] innocence.`
+> we suspected target [%s] of bot  
+> declare target [%s] innocence.
 
 ---
 
@@ -2328,18 +2187,16 @@ Max Character / Account : %d
 `//fakeitem_npc`
 
 Форматы ответов:
-
-- `target [%s] had Fakeitem`
-- `target [%s] didn't have botcheckitem`
+> target [%s] had Fakeitem  
+> target [%s] didn't have botcheckitem
 
 ---
 
 `//fakeitem_user`
 
 Форматы ответов:
-
-- `we suspected target [%s] of bot[FakeItem]`
-- `declare target [%s] innocence.`
+> we suspected target [%s] of bot[FakeItem]  
+> declare target [%s] innocence.
 
 ---
 
@@ -2385,19 +2242,15 @@ Max Character / Account : %d
 - `//pvpmatch check_all [on/off]`
 
 Сообщения:
-
-- `Now checking number of party members on PVPMatchSystem is enabled.`
-- `Now checking number of party members on PVPMatchSystem is disabled.`
+> Now checking number of party members on PVPMatchSystem is enabled.  
+> Now checking number of party members on PVPMatchSystem is disabled.
 
 ---
 
 `//set_buildercmd_level BuilderCmd level` - Изменяет в памяти уровень допуска зарегистрированной команды; требуется builder-уровень 1.
 
 Сообщение:
-
-```text
-builder cmd level set !!!
-```
+> builder cmd level set !!!
 
 ---
 
@@ -2420,20 +2273,14 @@ builder cmd level set !!!
 `//reset_mac [all | mac address(00-00-00-00-00-00)]`
 
 Сообщение:
-
-```text
-completed to reset mac
-```
+> completed to reset mac
 
 ---
 
 `//reset_ip [all | ip address(000.000.000.000)]`
 
 Сообщение:
-
-```text
-completed to reset ip
-```
+> completed to reset ip
 
 ---
 
@@ -2455,10 +2302,7 @@ completed to reset ip
 - `//premium_item withdraw warehouse_id amount`
 
 Формат ответа:
-
-```text
-warehouseNo[%I64d] item[%d:%I64d] buyer[%s]
-```
+> warehouseNo[%I64d] item[%d:%I64d] buyer[%s]
 
 ---
 
@@ -2525,9 +2369,8 @@ warehouseNo[%I64d] item[%d:%I64d] buyer[%s]
 `//show_dominion_registry dominion`
 
 Форматы ответов:
-
-- `Registry For Dominion : %s`
-- `%d. %s`
+> Registry For Dominion : %s  
+> %d. %s
 
 ---
 
@@ -2550,10 +2393,7 @@ warehouseNo[%I64d] item[%d:%I64d] buyer[%s]
 `//show_ownthing dominion`
 
 Формат ответа:
-
-```text
-Residence now/original [%d/%d], Position [%d,%d,%d]
-```
+> Residence now/original [%d/%d], Position [%d,%d,%d]
 
 ---
 
@@ -2564,10 +2404,7 @@ Residence now/original [%d/%d], Position [%d,%d,%d]
 `//show_dominion dominion`
 
 Сообщение:
-
-```text
-command accepted.
-```
+> command accepted.
 
 ---
 
@@ -2582,10 +2419,7 @@ command accepted.
 `//get_dominion_start`
 
 Формат ответа:
-
-```text
-Next : %d.%d.%d. %d:%d
-```
+> Next : %d.%d.%d. %d:%d
 
 ---
 
@@ -2596,10 +2430,7 @@ Next : %d.%d.%d. %d:%d
 `//get_dominion_end`
 
 Формат ответа:
-
-```text
-Next : %d.%d.%d. %d:%d
-```
+> Next : %d.%d.%d. %d:%d
 
 ---
 
@@ -2655,19 +2486,15 @@ Next : %d.%d.%d. %d:%d
 `//showvotesystem`
 
 Формат ответа:
-
-```text
-Target VoteCount[%d]/BonusCount[%d]/PlayTimeCount[%d]/BonusTimeLimit[%d]/PlayTime[%d]/InitialTime[%d-%d-%d-%d-%d-%d]
-```
+> Target VoteCount[%d]/BonusCount[%d]/PlayTimeCount[%d]/BonusTimeLimit[%d]/PlayTime[%d]/InitialTime[%d-%d-%d-%d-%d-%d]
 
 ---
 
 `//showteleporterinfo`
 
 Форматы ответов:
-
-- `TeleporterName[%s], param[%d, %d, %d, %d], pTeleporter->m_teleporterFlag[%d]`
-- `ParamName[%s] ParamValue[%s]`
+> TeleporterName[%s], param[%d, %d, %d, %d], pTeleporter->m_teleporterFlag[%d]  
+> ParamName[%s] ParamValue[%s]
 
 ---
 
@@ -2702,9 +2529,8 @@ Target VoteCount[%d]/BonusCount[%d]/PlayTimeCount[%d]/BonusTimeLimit[%d]/PlayTim
 `//show_target_pos` - Показывает координаты цели и расстояние до неё; если цель не найдена, использует вашего персонажа.
 
 Форматы ответов:
-
-- `targetPos [%d, %d, %d] dist[%d]`
-- `dir[%d] mydir[%d]`
+> targetPos [%d, %d, %d] dist[%d]  
+> dir[%d] mydir[%d]
 
 ---
 
@@ -2723,9 +2549,8 @@ Target VoteCount[%d]/BonusCount[%d]/PlayTimeCount[%d]/BonusTimeLimit[%d]/PlayTim
 `//show_item_info on/off`
 
 Сообщения:
-
-- `show_item_info on/off`
-- `Currently, you can see Item Info`
+> show_item_info on/off  
+> Currently, you can see Item Info
 
 ---
 
@@ -2760,10 +2585,7 @@ Target VoteCount[%d]/BonusCount[%d]/PlayTimeCount[%d]/BonusTimeLimit[%d]/PlayTim
 `//server_setting`
 
 Формат ответа:
-
-```text
-world_id:%d server_type:%d
-```
+> world_id:%d server_type:%d
 
 ---
 
@@ -2808,10 +2630,7 @@ world_id:%d server_type:%d
 `//set_pptp option`
 
 Формат ответа:
-
-```text
-PPTP Option : %d
-```
+> PPTP Option : %d
 
 ---
 
@@ -2890,10 +2709,7 @@ PPTP Option : %d
 `//get_post_delay`
 
 Формат ответа:
-
-```text
-waiting_delay: %d  reject_delay: %d  trade_reject_delay: %d  delete_delay: %d
-```
+> waiting_delay: %d  reject_delay: %d  trade_reject_delay: %d  delete_delay: %d
 
 ---
 
@@ -2928,10 +2744,7 @@ waiting_delay: %d  reject_delay: %d  trade_reject_delay: %d  delete_delay: %d
 `//show_pet_item`
 
 Формат ответа:
-
-```text
-Pet Item [%d][%d]
-```
+> Pet Item [%d][%d]
 
 ---
 
@@ -2954,9 +2767,8 @@ Pet Item [%d][%d]
 `//pos_in_tlm`
 
 Форматы ответов:
-
-- `set_size [%d, (%d ~ %d) (%d ~ %d) (%d ~ %d)]`
-- `set_size_fast [%d, (%d ~ %d) (%d ~ %d) (%d ~ %d)]`
+> set_size [%d, (%d ~ %d) (%d ~ %d) (%d ~ %d)]  
+> set_size_fast [%d, (%d ~ %d) (%d ~ %d) (%d ~ %d)]
 
 ---
 
@@ -2987,9 +2799,8 @@ Pet Item [%d][%d]
 `//show_shared_bbs`
 
 Сообщения:
-
-- `shared writable bbs can be seen`
-- `shared writable bbs hide`
+> shared writable bbs can be seen  
+> shared writable bbs hide
 
 ---
 
@@ -3056,18 +2867,16 @@ Pet Item [%d][%d]
 `//show_skill_info on/off`
 
 Сообщения:
-
-- `show_skill_info on/off`
-- `Currently, you can see Skill Info`
+> show_skill_info on/off  
+> Currently, you can see Skill Info
 
 ---
 
 `//show_move_pos on/off`
 
 Сообщения:
-
-- `show_move_pos on/off`
-- `Now, target not show move pos`
+> show_move_pos on/off  
+> Now, target not show move pos
 
 ---
 
@@ -3162,10 +2971,7 @@ Pet Item [%d][%d]
 `//skill_info`
 
 Формат ответа:
-
-```text
-skill [%s] exist. [%d]
-```
+> skill [%s] exist. [%d]
 
 ---
 
@@ -3176,9 +2982,8 @@ skill [%s] exist. [%d]
 `//show_packet`
 
 Сообщения:
-
-- `Now, show_packet on.`
-- `Now, you are show_packet off.`
+> Now, show_packet on.  
+> Now, you are show_packet off.
 
 ---
 
@@ -3197,10 +3002,7 @@ skill [%s] exist. [%d]
 `//set_shuttle id dir speed`
 
 Сообщение:
-
-```text
-shuttle setting completed.
-```
+> shuttle setting completed.
 
 ---
 
@@ -3219,9 +3021,8 @@ shuttle setting completed.
 `//shuttle_info id`
 
 Форматы ответов:
-
-- `[%d] speed : %d dir : %d node count : %d`
-- `node no %d. [%d, %d, %d] door name [%s] wait time [%d]`
+> [%d] speed : %d dir : %d node count : %d  
+> node no %d. [%d, %d, %d] door name [%s] wait time [%d]
 
 ---
 
@@ -3264,10 +3065,7 @@ shuttle setting completed.
 `//reset_skill_reuse_time [hhmm]` - Сбрасывает текущие задержки навыков выбранного игрока и записывает заданное время HHMM.
 
 Формат ответа:
-
-```text
-reset_skill_reuse_time [%02d:%02d]
-```
+> reset_skill_reuse_time [%02d:%02d]
 
 ---
 
@@ -3394,10 +3192,7 @@ reset_skill_reuse_time [%02d:%02d]
 `//set_daily_reset_time reset_type_name hhmm`
 
 Формат ответа:
-
-```text
-Current PC Cafe Daily Point Reset Time = %s
-```
+> Current PC Cafe Daily Point Reset Time = %s
 
 ---
 
